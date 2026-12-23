@@ -1,4 +1,4 @@
-# Write parquet that Power BI likes
+# Write parquet that Power BI likes - modified from Mim's original work https://github.com/djouallah/direct-lake-parquet-layout
 
 Power BI **Direct Lake** reads a Delta table's parquet directly: the first query transcodes each
 parquet **row group into one VertiPaq segment**, and every query after scans those segments. So
@@ -10,7 +10,7 @@ over each.
 
 **We use only real data, never synthetic.**
 
-- **Results:** <https://djouallah.github.io/direct-lake-parquet-layout/>
+- **Results:** <https://krisbock.github.io/direct-lake-parquet-layout/>
 - **How it works**, as a one-hour tour with demos: why an open format makes the writer decide the
   read cost ([Introduction](https://djouallah.github.io/direct-lake-parquet-layout/intro.html)), what is
   inside a parquet file ([Parquet](https://djouallah.github.io/direct-lake-parquet-layout/parquet.html)),
